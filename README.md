@@ -93,5 +93,3 @@ See the separately maintained **GitHub Wiki** above for a detailed guide on esta
 ## Current Status
 
 The analysis results are documented in a separate report and are omitted from this repository due to size constraints.
-
-The analysis results are documented in a separate report and are omitted from this repository due to size constraints.
